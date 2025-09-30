@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Winchit</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb229044165547292</string>
+				<string>com.googleusercontent.apps.758443170170-ft5v4c2o4psb2uav6t3cd29b68t75vrj</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>app-1-758443170170-ios-58f841df6011db30375ec3</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>FacebookAppID</key>
+	<string>229044165547292</string>
+	<key>FacebookClientToken</key>
+	<string>c1bf4ec5e1289fc47f88c775bc9366b2</string>
+	<key>FacebookDisplayName</key>
+	<string>Winchit</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>localhost</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>This app want to access media to upload files from local storage</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Winchit needs access to your camera to set a profile photo, personalising your account.We only use your photo for this purpose and respect your privacy.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Our app requests location access to enhance your vehicle relocation experience.This allows us to offer precise pickup and drop-off, real-time tracking and seamless communication with our drivers.Your location data is protected and used solely for our service.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Our app requests location access to enhance your vehicle relocation experience.This allows us to offer precise pickup and drop-off, real-time tracking and seamless communication with our drivers.Your location data is protected and used solely for our service.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Our app requests location access to enhance your vehicle relocation experience.This allows us to offer precise pickup and drop-off,real-time tracking and seamless communication with our drivers.Your location data is protected and used solely for our service.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This app uses microphone to make calls with driver</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Winchit needs access to your gallery to set a profile photo, personalising your account.We only use your photo for this purpose and respect your privacy.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Winchit needs access to your gallery to set a profile photo, personalising your account.We only use your photo for this purpose and respect your privacy.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>FontsFree-Net-proxima_nova_reg-webfont.ttf</string>
+		<string>FontsFree-Net-Proxima-Nova-Soft-W03-Semibold.ttf</string>
+		<string>Proxima Nova Alt Bold.otf</string>
+		<string>Proxima Nova Alt Thin.otf</string>
+		<string>Proxima Nova Black.otf</string>
+		<string>Proxima Nova Bold.otf</string>
+		<string>Proxima Nova Extrabold.otf</string>
+		<string>Proxima Nova Thin.otf</string>
+		<string>Proxima_Nova_Rg.ttf</string>
+		<string>ProximaNova-Medium.ttf</string>
+		<string>ProximaNova-Regular.otf</string>
+		<string>ProximaNovaA-Light.otf</string>
+		<string>AntDesign.ttf</string>
+		<string>Entypo.ttf</string>
+		<string>EvilIcons.ttf</string>
+		<string>Feather.ttf</string>
+		<string>FontAwesome.ttf</string>
+		<string>FontAwesome5_Brands.ttf</string>
+		<string>FontAwesome5_Regular.ttf</string>
+		<string>FontAwesome5_Solid.ttf</string>
+		<string>Fontisto.ttf</string>
+		<string>Foundation.ttf</string>
+		<string>Ionicons.ttf</string>
+		<string>MaterialCommunityIcons.ttf</string>
+		<string>MaterialIcons.ttf</string>
+		<string>Octicons.ttf</string>
+		<string>SimpleLineIcons.ttf</string>
+		<string>Zocial.ttf</string>
+		<string>Proxima Nova Black Italic.otf</string>
+		<string>Proxima Nova Bold Italic.otf</string>
+		<string>Proxima Nova Extrabold Italic.otf</string>
+		<string>Proxima Nova Light Italic.otf</string>
+		<string>Proxima Nova Light.otf</string>
+		<string>Proxima Nova Regular Italic.otf</string>
+		<string>Proxima Nova Regular.otf</string>
+		<string>Proxima Nova Semibold Italic.otf</string>
+		<string>Proxima Nova Semibold.otf</string>
+		<string>Proxima Nova Thin Italic.otf</string>
+		<string>Proxima-Nova-Soft-W03-Semibold.ttf</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>

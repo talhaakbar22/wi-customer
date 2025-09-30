@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Winchit</string>
+    <!-- <string name="facebook_app_id">1010265266406454</string> -->
+    <string name="facebook_app_id">229044165547292</string>
+    <string name="fb_login_protocol_scheme">fb1234</string>
+    <string name="facebook_client_token">c1bf4ec5e1289fc47f88c775bc9366b2</string>
+    <string name="google_maps_api_key">AIzaSyAvMJQfSi7KEWnICftMup-QuqjEcSIGgp0</string>
+</resources>

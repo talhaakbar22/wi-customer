@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>758443170170-22fnadnjdi9ej54j40v8v3i0de27vocc.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.758443170170-22fnadnjdi9ej54j40v8v3i0de27vocc</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>758443170170-23lf2ngbr6dc81rjmolivnchgurrm2f6.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA393rAqA-WXxAzg9gonB8c0XbT7sRXocg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>758443170170</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.codefreaks.winchitapp.customer</string>
+	<key>PROJECT_ID</key>
+	<string>winchit</string>
+	<key>STORAGE_BUCKET</key>
+	<string>winchit.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:758443170170:ios:58f841df6011db30375ec3</string>
+	<key>DATABASE_URL</key>
+	<string>https://winchit.firebaseio.com</string>
+</dict>
+</plist>

@@ -1,0 +1,162 @@
+{
+  "project_info": {
+    "project_number": "758443170170",
+    "firebase_url": "https://winchit.firebaseio.com",
+    "project_id": "winchit",
+    "storage_bucket": "winchit.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758443170170:android:295cb1ce8e0bd6d3375ec3",
+        "android_client_info": {
+          "package_name": "com.codefreaks.winchit.support"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "758443170170-biepluomv6ut47gvohqfie9inul8bc98.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codefreaks.winchit.support",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdrEPYkAa-V8C19_xBE1A120OfDrgvgMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "758443170170-22fnadnjdi9ej54j40v8v3i0de27vocc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.codefreaks.winchitapp.customer",
+                "app_store_id": "1642303948"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758443170170:android:601bdb521e0757bd375ec3",
+        "android_client_info": {
+          "package_name": "com.codefreaks.winchitapp.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "758443170170-5qhllrtq8nm9i208ion17vj031s9ktvk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codefreaks.winchitapp.customer",
+            "certificate_hash": "66e9eea548df1b1445b92f4ffe1a7d75e2d6b858"
+          }
+        },
+        {
+          "client_id": "758443170170-k82d2fh370qmlb69j3e0git23ca1rg8k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codefreaks.winchitapp.customer",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "758443170170-tleclm7vfqt84644fnqgtdp7514mhevf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codefreaks.winchitapp.customer",
+            "certificate_hash": "aaef692c538155f829f874742c95a9d184611865"
+          }
+        },
+        {
+          "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdrEPYkAa-V8C19_xBE1A120OfDrgvgMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "758443170170-22fnadnjdi9ej54j40v8v3i0de27vocc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.codefreaks.winchitapp.customer",
+                "app_store_id": "1642303948"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758443170170:android:a274829e0116ef30375ec3",
+        "android_client_info": {
+          "package_name": "com.codefreaks.winchitapp.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "758443170170-37s3q7jj2603pr3g781hnd1dhkovfvh8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codefreaks.winchitapp.driver",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdrEPYkAa-V8C19_xBE1A120OfDrgvgMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "758443170170-g5vn61rbe9ori51rp8kr5serfkm897pq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "758443170170-22fnadnjdi9ej54j40v8v3i0de27vocc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.codefreaks.winchitapp.customer",
+                "app_store_id": "1642303948"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,15 @@
+export const AppColor = {
+  defaultBackground: '#4A90E2',
+  greyColor: '#33333D',
+  drawerBackground: '#F1F4F7',
+  badgeColor: '#FF3B30',
+  globeRedColor: '#EC0000',
+  globeGreenColor: '#00903D',
+  textColor: '#333333',
+  buttonDisableColor: '#C6C6C6',
+  hightlightColor: '#4A90E2',
+  white: '#ffff',
+  red: '#F25138',
+  starSelectedColor: '#FFC043',
+  starUnselectedColor: '#E8E8E8',
+};
